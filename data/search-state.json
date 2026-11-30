@@ -88,63 +88,87 @@
     },
     {
       "id": "term:Noble Gas Geochronology Laboratory",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:53:59.145Z",
+      "results": 7
     },
     {
       "id": "term:Geoscience Atom Probe",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:54:10.394Z",
+      "results": 49
     },
     {
       "id": "term:National Argon Map",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:54:25.794Z",
+      "results": 4
     },
     {
       "id": "term:AuScope VLBI",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:54:44.463Z",
+      "results": 67
     },
     {
       "id": "term:Yarragadee VLBI",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:04.723Z",
+      "results": 106
     },
     {
       "id": "term:Katherine VLBI",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:05.406Z",
+      "results": 1
     },
     {
       "id": "term:Mt Pleasant VLBI",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:07.531Z",
+      "results": 42
     },
     {
       "id": "term:AusPass seismic",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:13.292Z",
+      "results": 55
     },
     {
       "id": "term:AusLAMP",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:31.315Z",
+      "results": 108
     },
     {
       "id": "term:Australian Seismometers in Schools",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:55:37.417Z",
+      "results": 45
     },
     {
       "id": "term:Australian Geophysical Observing System",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:56:20.547Z",
+      "results": 102
     },
     {
       "id": "term:EarthByte",
-      "status": "pending",
-      "attempts": 0
+      "status": "done",
+      "attempts": 1,
+      "done_at": "2026-11-30T15:56:35.927Z",
+      "results": 151
     },
     {
       "id": "term:GPlates",
@@ -272,5 +296,5 @@
       "attempts": 0
     }
   ],
-  "updated": "2026-11-30T03:37:34.236Z"
+  "updated": "2026-11-30T15:56:36.002Z"
 }
