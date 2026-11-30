@@ -1,5 +1,5 @@
 {
- "harvested": "2026-11-24T23:39:54.554Z",
+ "harvested": "2026-11-30T14:09:03.856Z",
  "sources": {
   "10.58024/agagb8a11ca7": {
    "platform": "EarthBank",
@@ -838,7 +838,7 @@
   },
   "10.7914/94f1-7h05": {
    "platform": "AusPass",
-   "name": "Mt. Stromolo DAS Sensors",
+   "name": "Mt. Stromlo DAS Sensors",
    "citing": []
   },
   "10.7914/sn/5g_2018": {
@@ -1189,6 +1189,221 @@
   "10.7914/sn/zr_2009": {
    "platform": "AusPass",
    "name": "MINQ (Mount Isa Northern Queensland)",
+   "citing": []
+  },
+  "10.25914/f01x-b211": {
+   "platform": "NCI",
+   "name": "Magnetotelluric Broadband Surveys of Australia",
+   "citing": []
+  },
+  "10.25914/c7cn-cc79": {
+   "platform": "NCI",
+   "name": "Magnetotelluric Broadband Surveys of New South Wales",
+   "citing": []
+  },
+  "10.25914/7y87-be31": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, New South Wales, 2017",
+   "citing": []
+  },
+  "10.25914/1j7n-4x68": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, New South Wales, 2017 (Level-2",
+   "citing": []
+  },
+  "10.25914/bxyq-6355": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province,  New South Wales, 2017 (Level-",
+   "citing": []
+  },
+  "10.25914/gzb5-nw36": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, New South Wales, 2017 (Packed ",
+   "citing": []
+  },
+  "10.25914/rgpm-7528": {
+   "platform": "NCI",
+   "name": "Magnetotelluric Broadband Surveys of South Australia",
+   "citing": []
+  },
+  "10.25914/9tsg-0w07": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Jupiter Prospect, South Australia, 2021",
+   "citing": []
+  },
+  "10.25914/mjv0-9391": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Jupiter Prospect, South Australia, 2021 (Level-2 produ",
+   "citing": []
+  },
+  "10.25914/hp5k-e502": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Jupiter Prospect, South Australia, 2021 (Level-2 EDI p",
+   "citing": []
+  },
+  "10.25914/drc8-h859": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Jupiter Prospect, South Australia, 2021 (Packed raw MT",
+   "citing": []
+  },
+  "10.25914/ewrk-3s55": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Kapunda, South Australia, 2019–2020",
+   "citing": []
+  },
+  "10.25914/7nat-bw91": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Kapunda, South Australia, 2019–2020 (Level-2 products)",
+   "citing": []
+  },
+  "10.25914/dw4t-tp98": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Kapunda, South Australia, 2019–2020 (Level-2 EDI produ",
+   "citing": []
+  },
+  "10.25914/cbnk-0v81": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Kapunda, South Australia, 2019–2020 (Packed raw MTU-8A",
+   "citing": []
+  },
+  "10.25914/zhb7-3e78": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Burra region, Northern Mount Lofty Ranges, South A",
+   "citing": []
+  },
+  "10.25914/b06g-7328": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Burra region, Northern Mount Lofty Ranges, South A",
+   "citing": []
+  },
+  "10.25914/w3t0-wx05": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Burra region, Northern Mount Lofty Ranges, South A",
+   "citing": []
+  },
+  "10.25914/83vd-5h77": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Burra region, Northern Mount Lofty Ranges, South A",
+   "citing": []
+  },
+  "10.25914/je9d-5q16": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, South Australia, 2017",
+   "citing": []
+  },
+  "10.25914/5sjj-w769": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, South Australia, 2017 (Level-2",
+   "citing": []
+  },
+  "10.25914/hjx6-9b58": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, South Australia, 2017 (Level-2",
+   "citing": []
+  },
+  "10.25914/t0an-6308": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Curnamona Province, South Australia, 2017 (Packed ",
+   "citing": []
+  },
+  "10.25914/thq3-r534": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Kalkaroo Cu-Au Deposit, South Australia, 2020-2021",
+   "citing": []
+  },
+  "10.25914/n01p-4r41": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Kalkaroo Cu-Au Deposit, South Australia, 2020-2021",
+   "citing": []
+  },
+  "10.25914/fenn-he68": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Kalkaroo Cu-Au Deposit, South Australia, 2020-2021",
+   "citing": []
+  },
+  "10.25914/8cwh-7t72": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Kalkaroo Cu-Au Deposit, South Australia, 2020-2021",
+   "citing": []
+  },
+  "10.25914/xswv-5069": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Newer Volcanic Province, South Australia, 2019",
+   "citing": []
+  },
+  "10.25914/eq0e-5a94": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Newer Volcanic Province, South Australia, 2019 (Le",
+   "citing": []
+  },
+  "10.25914/wxkq-hj14": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Newer Volcanic Province, South Australia, 2019 (Le",
+   "citing": []
+  },
+  "10.25914/7vwr-da74": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Newer Volcanic Province, South Australia, 2019 (Pa",
+   "citing": []
+  },
+  "10.25914/sv5r-zw68": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022",
+   "citing": []
+  },
+  "10.25914/zgt4-y006": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Level",
+   "citing": []
+  },
+  "10.25914/jsdc-pn25": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Level",
+   "citing": []
+  },
+  "10.25914/2q8x-4575": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Vulcan IOCG Prospect, South Australia, 2022 (Packe",
+   "citing": []
+  },
+  "10.25914/zt3m-vv79": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Western Gawler Craton, South Australia, 2022",
+   "citing": []
+  },
+  "10.25914/4053-hk60": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Western Gawler Craton, South Australia, 2022 (Leve",
+   "citing": []
+  },
+  "10.25914/zmtf-3n02": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Western Gawler Craton, South Australia, 2022 (Leve",
+   "citing": []
+  },
+  "10.25914/5wk6-4x80": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of the Western Gawler Craton, South Australia, 2022 (Pack",
+   "citing": []
+  },
+  "10.25914/jktf-7p40": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Tumby Bay, Eyre Peninsula, South Australia, 2018-2019",
+   "citing": []
+  },
+  "10.25914/hgvk-zy76": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Tumby Bay, Eyre Peninsula, South Australia, 2018-2019 ",
+   "citing": []
+  },
+  "10.25914/zetb-0430": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Tumby Bay, Eyre Peninsula, South Australia, 2018-2019 ",
+   "citing": []
+  },
+  "10.25914/m68g-qx20": {
+   "platform": "NCI",
+   "name": "Magnetotelluric survey of Tumby Bay, Eyre Peninsula, South Australia, 2018-2019 ",
    "citing": []
   },
   "10.25914/kf96-nb26": {
